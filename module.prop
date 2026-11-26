@@ -1,0 +1,6 @@
+id=oneplus_google_ota_blocker
+name=OnePlus Google OTA Blocker
+version=1.4.3
+versionCode=143
+author=soranerai
+description=Disables OnePlus OTA packages and two Google Play services OTA components.
