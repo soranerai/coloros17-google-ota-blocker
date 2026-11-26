@@ -10,4 +10,5 @@ After boot, inspect `/data/adb/oneplus_google_ota_blocker/boot.log` for mount an
 
 On removal it attempts to unmount its own bind mounts and schedules restoration through KernelSU service.d after reboot. It enables all four named packages that are present, all three GMS components, and automatic system updates, including items that were disabled before installation. Failures are retried on later boots. Reboots and Play services updates can alter component state; the script reapplies its rules at boot. Blocking firmware updates also blocks firmware security patches.
 
-Sources: OxygenOS 16 OTA Remover by crankshift (installed module); Block OTA Update v7.3 by manhgdev, https://github.com/manhgdev/Block-OTA-Update/tree/v7.3.
+Sources: OxygenOS 16 OTA Remover by crankshift; 
+Block OTA Update v7.3 by manhgdev;
